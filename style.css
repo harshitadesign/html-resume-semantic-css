@@ -1,0 +1,72 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #F7F7F7;
+}
+
+header {
+    padding: 2rem 4rem;
+    border-bottom: 2px solid #29213f;
+    color: #000000;
+}
+
+header h5 {
+    color: #F1554B;
+}
+
+header ul {
+    list-style: none;
+}
+
+header a {
+    color: inherit;
+    text-transform: none;
+    font-style: normal;
+}
+
+header a :hover {
+color: hotpink;
+}
+
+header ul :hover {
+    color: hotpink;
+}
+
+header img {
+    display: block;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+    filter: grayscale(1);
+    margin: 1rem auto;
+    max-width: 30%;
+}
+
+main {
+    margin: 1rem;
+    padding: 2rem 3rem;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+p {
+    max width: 80ch
+    margin: 0.5rem 0;
+}
+
+section li {
+    margin: 0.5rem 0;
+}
+
+section li h3,
+section li p {
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+}
